@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.bamsolokuro2026.smartops",
+        "sha256_cert_fingerprints": ["47:FD:15:39:A1:0C:10:1C:CA:E9:2E:55:41:87:1C:D9:23:6A:D3:40:F8:C5:8E:5A:53:72:15:2A:98:79:3C:AC"]
+      }
+    }]
